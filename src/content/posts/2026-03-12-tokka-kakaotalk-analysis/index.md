@@ -1,5 +1,5 @@
 ---
-title: "카카오톡 대화 분석 서비스를 하루 만에 배포한 이야기"
+title: "카톡 대화 분석 서비스를 만들며 마주한 텍스트 파싱과 LLM 출력 제어 과정"
 description: "카카오톡 대화 내보내기 파일로 대화 패턴과 성격, 관계를 분석해 주는 톡까(Tokka)를 하루 만에 만들어 배포했습니다. 만들고 보니 AI 제품에서 진짜 어려운 건 AI가 아니었습니다."
 date: 2026-03-12
 permalink: /tokka-kakaotalk-analysis
@@ -7,7 +7,7 @@ tags: [AI, Python, FastAPI, React, Gemini, K8s, SideProject]
 published: true
 ---
 
-# 카카오톡 대화 분석 서비스를 하루 만에 배포한 이야기
+# 카톡 대화 분석 서비스를 만들며 마주한 텍스트 파싱과 LLM 출력 제어 과정
 
 > "ㅋ 몇 개 치는지가 성격이라는 거, 알고 계셨나요?"
 
