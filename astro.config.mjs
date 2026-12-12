@@ -42,7 +42,11 @@ export default defineConfig({
     }),
     mdx(),
     react(),
-    sitemap(),
+    sitemap({
+      // 관리 화면과 다른 곳으로 넘기는 noindex 페이지는 sitemap에 넣지 않는다.
+      // (sitemap에 noindex 주소가 있으면 Search Console이 색인 제외 사유로 알린다.)
+      filter: (page) => !/\/(admin|services)\/?$/.test(new URL(page).pathname),
+    }),
   ],
   markdown: {
     // Astro 7은 Sätteri를 기본 마크다운 프로세서로 쓴다. rehype 플러그인은
